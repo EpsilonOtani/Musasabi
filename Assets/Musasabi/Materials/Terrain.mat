@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Terrain
+  m_Shader: {fileID: 4800000, guid: 343e767f5b8268949b88f557adbcbbf0, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CliffA:
+        m_Texture: {fileID: 2800000, guid: 634e94219f76375489f781dd19c20966, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CliffM:
+        m_Texture: {fileID: 2800000, guid: ea1641a0c38157f4294549ddef9fd3f3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CliffN:
+        m_Texture: {fileID: 2800000, guid: ecb57c20aadf2f14db3a1026ed6c786b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassA:
+        m_Texture: {fileID: 2800000, guid: 826aca8c825e6c74c984857ef49ab3ce, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassM:
+        m_Texture: {fileID: 2800000, guid: 06748f89a614bf442bf25cfd9ce85f1f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GrassN:
+        m_Texture: {fileID: 2800000, guid: 225b3f2a2f975074197729813b4a9dda, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PebbleA:
+        m_Texture: {fileID: 2800000, guid: e65d5376fc3c8ee4db02500f768d6e8b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PebbleM:
+        m_Texture: {fileID: 2800000, guid: 5f1445914670b204080aba6657b7433e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PebbleN:
+        m_Texture: {fileID: 2800000, guid: 77e7415b288a9cb4f968020dcbbc0568, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SoilA:
+        m_Texture: {fileID: 2800000, guid: a02876bfa0229ed468153a10653cfbc9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SoilM:
+        m_Texture: {fileID: 2800000, guid: 52365f27225d9a3469c9ffb179343634, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SoilN:
+        m_Texture: {fileID: 2800000, guid: f63224b6b91e93c419e9cb4bd56fda3f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Soft: 0.14
+    m_Colors:
+    - _CliffTint: {r: 1.12, g: 1.0101961, b: 0.92235297, a: 1}
+    - _GrassTint: {r: 1.0716863, g: 1.12, b: 0.9135686, a: 1}
+    - _Scale: {r: 0.16, g: 0.17, b: 0.075, a: 0.2}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

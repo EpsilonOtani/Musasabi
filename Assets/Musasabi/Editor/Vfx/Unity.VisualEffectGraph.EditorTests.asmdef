@@ -1,0 +1,12 @@
+{
+    "name": "Unity.VisualEffectGraph.EditorTests",
+    "rootNamespace": "Musasabi.EditorTools",
+    "references": [
+        "Unity.VisualEffectGraph.Editor",
+        "Unity.VisualEffectGraph.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}

@@ -136,3 +136,11 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# EOSの認証情報は絶対にコミットしない
+/[Aa]ssets/StreamingAssets/EOS/*.json
+/[Aa]ssets/StreamingAssets/EOS/*.json.meta
+
+# 個人のエディタ設定・画面キャプチャ
+.idea/
+/Screenshots/

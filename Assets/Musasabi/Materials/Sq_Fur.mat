@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Sq_Fur
+  m_Shader: {fileID: 4800000, guid: e59bb6bfa4453a44597a45277361a704, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 762ceca9305d7374dab43aa7a34928ca, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskMap:
+        m_Texture: {fileID: 2800000, guid: 1296f55463f5c9e41ae2b394b5ad0b9c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: 8e5ca5e48334de44fa5def90d8e83f53, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PaintMap:
+        m_Texture: {fileID: 2800000, guid: 86fe51497e24f884fbf8a38b6a548118, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Cull: 0
+    - _Flash: 0
+    - _Flutter: 0
+    - _FurAmount: 0.32
+    - _Gloss: 0.25
+    - _OutlineWidth: 2.6
+    - _Rim: 0.9
+    - _Trans: 1.1
+    m_Colors:
+    - _BellyColor: {r: 0.98999995, g: 0.87, b: 0.71, a: 1}
+    - _Billow: {r: 0, g: 0, b: 0, a: 0}
+    - _Color: {r: 0.7, g: 0.45, b: 0.26999995, a: 1}
+    - _DarkColor: {r: 0.56, g: 0.30999997, b: 0.19999996, a: 1}
+    - _EarColor: {r: 0.94, g: 0.56, b: 0.54999995, a: 1}
+    - _Emission: {r: 0, g: 0, b: 0, a: 0}
+    - _OutlineColor: {r: 0.22999996, g: 0.13999996, b: 0.089999996, a: 1}
+    - _ShadeTint: {r: 0.84, g: 0.72, b: 0.84, a: 1}
+    - _WhiteColor: {r: 0.97999996, g: 0.96, b: 0.94, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
